@@ -18,6 +18,7 @@ Repository foundation and validation tooling are being prepared. There is no rel
 
 - The archive metadata titles the record "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Data", so it names the group the repository belongs to; only the title changes.
 - The open Dependabot updates are adopted: the development lock moves coverage to 7.17.3, cyclonedx-bom to 9.0.0, mypy to 2.4.1, ruff to 0.17.6, types-pyyaml to 6.0.12.20261113 and virtualenv to 21.14.13 and adds ast-serialize 0.13.1; the rejection lock moves coverage to 7.17.3; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
+- The README shows the repository's header image, one badge block (CI, GitHub Sponsors, Buy Me a Coffee, the licence, REUSE, OpenSSF Best Practices), the group map linking `docs/ecosystem.md`, the page the group shares, a Standards section, and the PROTOSCIENCE, ANULUM and Fortis Studio logos at fixed heights; the brand marks are kept in `docs/assets/brand/`. `COMPLIANCE.md` and `PRACTICES.md` state, from measured facts, the standards and practices the repository implements and those planned.
 
 ### Security
 
