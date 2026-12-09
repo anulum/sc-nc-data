@@ -20,6 +20,7 @@ SC-NC-DATA — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/sc-nc-data)](https://api.reuse.software/info/github.com/anulum/sc-nc-data)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17632/badge)](https://www.bestpractices.dev/projects/17632)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24989189.svg)](https://doi.org/10.5281/zenodo.24989189)
 
 SC-NC Data is being built as the data layer split out of SC-NeuroCore: dataset manifests, the encoders that turn signals into spikes, the codecs that compress spike streams without loss, and the event datasets and sensor sources they draw on. It imports SC-NC Core, SC-NC Catalogue and SC-NC Engine. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed dataset loader, input encoder, spike codec or qualified record schema.
 
@@ -81,7 +82,7 @@ Every future record will carry its source and environment digests, its numeric f
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or benchmark result.
 
 ## Licence
