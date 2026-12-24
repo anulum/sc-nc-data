@@ -14,10 +14,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "SC-NC-DATA",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "17f9a5ba9977ade2160bbcbef8bf7b448cc6b4714c1d65679fded30068e2b4c5",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "1ab0349d44523041fd4c0484087d5901c2410060cc782a10e7466cf3d7bf954c",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",
