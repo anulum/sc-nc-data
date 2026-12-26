@@ -31,6 +31,7 @@ SC-NC Data is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROM
 </p>
 
 **What does not exist yet:**
+
 - any code moved from SC-NeuroCore;
 - a registered runtime record schema;
 - an installed dataset loader, input encoder or spike codec.
@@ -56,12 +57,14 @@ SC-NC Data is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROM
 **Code planned to move here from SC-NeuroCore,** package by package, when SC-NeuroCore's split import gate allows it: `datasets`, `encoding`, `spike_codec`, `spike_dsp`, `audio`, `augmentation`, `sensors`, `sources` and `fusion`.
 
 **Explicit non-claims and operating boundaries:**
+
 - It contains no trainer and no simulator; it supplies and encodes data.
 - A dataset manifest records a licence; it does not grant one.
 
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -82,6 +85,7 @@ Every future record will carry its source and environment digests, its numeric f
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or benchmark result.
 
@@ -115,6 +119,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine
